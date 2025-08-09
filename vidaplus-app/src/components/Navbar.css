@@ -1,0 +1,32 @@
+.navbar {
+  width: 100%;
+  height: 70px;
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  padding: 0 40px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  box-sizing: border-box; 
+}
+
+.navbar-logo img {
+  height: 150px;
+  width: auto;
+}
+
+.navbar-links {
+  margin: 0 auto;
+  display: flex;
+  gap: 40px;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: #333333;
+  font-weight: 500;
+  font-size: 16px;
+}
+
+.navbar-profile {   
+  color: #333333;
+}

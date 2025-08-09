@@ -1,0 +1,150 @@
+/* Container principal do Dashboard com largura máxima e centralizado */
+.dashboard-container {
+  padding: 40px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Cabeçalho de boas-vindas */
+.dashboard-header {
+  margin-bottom: 30px;
+  background: linear-gradient(to right, #f0f7fa, #FFFFFF);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard-header h1 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #333333;
+}
+
+.dashboard-header p {
+  font-size: 16px;
+  color: #555;
+}
+
+/* Estilo base para todos os Cards */
+.card {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+}
+
+/* --- Cards de Resumo (Topo) --- */
+
+.summary-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.summary-card {
+  position: relative;
+  height: 120px;
+  overflow: hidden;
+}
+
+.card-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+.summary-card strong {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.metric-number {
+  font-size: 36px;
+  font-weight: bold;
+  align-self: flex-start;
+}
+
+.icon-plus {
+  font-size: 36px;
+  font-weight: bold;
+  color: #2E8B57;
+  align-self: flex-start;
+}
+
+.yellow { color: #FFC107; }
+.blue { color: #2A7F9E; }
+.green { color: #2E8B57; }
+
+/* Posicionamento do ícone de fundo nos cards de resumo */
+.card-background-icon {
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  font-size: 50px;
+  color: rgba(0, 0, 0, 0.04);
+  z-index: 1;
+}
+
+/* --- Cards de Detalhe (Baixo) --- */
+
+.detail-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.detail-card-large h2 {
+  font-size: 22px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.detail-card-large p,
+.detail-card-large li {
+  margin-bottom: 12px;
+  font-size: 16px;
+  color: #555555;
+}
+
+.detail-card-large strong {
+  font-weight: 600;
+  color: #333333;
+}
+
+.detail-card-large a {
+  color: #2A7F9E;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.detail-card-large a:hover {
+  text-decoration: underline;
+}
+
+.see-all-link {
+  display: block;
+  text-align: right;
+  margin-top: 20px;
+  font-weight: 600;
+}
+
+/* Estilo da lista de resultados, agora simplificado */
+.detail-card-large ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.detail-card-large ul li {
+  display: flex;
+  align-items: center;
+}

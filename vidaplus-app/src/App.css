@@ -1,0 +1,6 @@
+/* Estilo global da aplicação */
+.app-container {
+  width: 100vw;
+  min-height: 100vh; /* Garante que o fundo ocupe a tela toda */
+  background-color: #F4F7F6;
+}
